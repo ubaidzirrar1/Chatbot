@@ -1,0 +1,193 @@
+# Corvit Systems Rawalpindi — Official Knowledge Base
+
+[DATA NOTICE]
+This knowledge base combines VERIFIED public information for Corvit Systems Rawalpindi
+with clearly marked [SAMPLE DATA] entries for illustrative course durations, PKR fees,
+sample instructors, lab capacities, weekly timetables, and institute policies.
+Always verify current batch fees and seat availability with the Rawalpindi campus desk.
+
+================================================================================
+## 1. Campus Overview, Address & Official Contact Information [VERIFIED]
+================================================================================
+- Institute Name: Corvit Systems Rawalpindi (also referred to as Corvit System Rawalpindi)
+- Campus Address: 2nd Floor, Zawar Center, Near 6th Road Bridge (Opposite Rabi Center), Main Murree Road, Satellite Town, Rawalpindi, Pakistan.
+- Landline Phone: 051-4928004 / 051-4928005 (+92 51 4928004-5)
+- Official WhatsApp: +92 311 1444473 (0311-1444473)
+- Official Email: rwp@corvit.com
+- Official Websites: https://www.corvit.com.pk and https://www.corvit.com
+- Campus Office Hours [SAMPLE DATA]: Monday to Saturday, 9:00 AM – 9:00 PM; Sunday (Weekend Classes Only), 10:00 AM – 5:00 PM.
+- Delivery Modes [VERIFIED]: On-campus instructor-led physical classes in Rawalpindi and live online interactive sessions.
+- Collaborations [VERIFIED]: Offers industry-aligned IT certification training and government-affiliated skill programs (such as NAVTTC collaborations).
+
+================================================================================
+## 2. Networking Courses — Cisco & Huawei [VERIFIED + SAMPLE FEES/DURATIONS]
+================================================================================
+### CCNA (Cisco Certified Network Associate — 200-301)
+- Status: [VERIFIED COURSE]
+- Overview [VERIFIED]: Foundational networking program covering network fundamentals, IP connectivity, IPv4/IPv6 subnetting, routing and switching, VLANs, OSPF, NAT, ACLs, wireless fundamentals, and network security basics.
+- Duration [SAMPLE DATA]: 8 Weeks (2 months), 3 sessions/week (2 hours each) or weekend track.
+- Fee (PKR) [SAMPLE DATA]: PKR 25,000 (standard on-campus) / PKR 20,000 (online).
+- Prerequisites [SAMPLE DATA]: Basic computer literacy; no prior networking experience required.
+
+### CCNP (Cisco Certified Network Professional — Enterprise ENCOR / ENARSI)
+- Status: [VERIFIED COURSE]
+- Overview [VERIFIED]: Advanced enterprise networking track covering dual-stack architecture, virtualization, infrastructure, complex routing (OSPF, BGP, EIGRP), VPNs, automation, and enterprise troubleshooting.
+- Duration [SAMPLE DATA]: 12 Weeks (3 months).
+- Fee (PKR) [SAMPLE DATA]: PKR 45,000.
+- Prerequisites [SAMPLE DATA]: CCNA-level networking knowledge.
+
+### CCIE (Cisco Certified Internetwork Expert — Enterprise Infrastructure)
+- Status: [VERIFIED COURSE]
+- Overview [VERIFIED]: Expert-level hands-on bootcamp focused on complex enterprise topologies, SD-WAN, SD-Access, advanced BGP/MPLS, automation, and lab exam readiness.
+- Duration [SAMPLE DATA]: 20 Weeks (5 months) intensive rack-lab program.
+- Fee (PKR) [SAMPLE DATA]: PKR 120,000 (includes dedicated rack hours).
+- Prerequisites [SAMPLE DATA]: CCNP-level experience recommended.
+
+### Huawei Networking Tracks (HCIA / HCIP / HCIE)
+- Status: [VERIFIED COURSE]
+- Overview [VERIFIED]: Official-aligned Huawei Datacom certification preparation covering routing, switching, campus networks, and enterprise WAN design.
+- Duration & Fee [SAMPLE DATA]: HCIA: 8 Weeks (PKR 24,000); HCIP: 12 Weeks (PKR 42,000); HCIE: 16 Weeks (PKR 95,000).
+
+================================================================================
+## 3. Cybersecurity Courses (CEH, SOC Analyst, Firewalls) [VERIFIED + SAMPLE DATA]
+================================================================================
+### CEH (Certified Ethical Hacker)
+- Status: [VERIFIED COURSE]
+- Overview [VERIFIED]: Hands-on cybersecurity course covering reconnaissance, scanning, enumeration, system hacking, web application vulnerabilities, wireless security, penetration testing methodology, and countermeasures.
+- Duration [SAMPLE DATA]: 10 Weeks (2.5 months).
+- Fee (PKR) [SAMPLE DATA]: PKR 38,000.
+- Prerequisites [SAMPLE DATA]: Basic networking (TCP/IP) and Linux familiarity.
+
+### SOC Analyst & Blue Team Defense
+- Status: [VERIFIED COURSE]
+- Overview: Security Operations Center monitoring, SIEM log analysis, incident response, threat hunting, and alert triage.
+- Duration & Fee [SAMPLE DATA]: 10 Weeks, PKR 35,000.
+
+### CHFI (Computer Hacking Forensic Investigator) & Firewalls (Palo Alto / Fortinet)
+- Status: [VERIFIED COURSE]
+- Overview: Digital forensics investigation, evidence acquisition, next-gen firewall policy configuration, IPS/IDS, and VPN tunnels.
+- Duration & Fee [SAMPLE DATA]: CHFI: 8 Weeks (PKR 34,000); Firewall Track (Palo Alto & Fortinet NSE): 8 Weeks (PKR 36,000).
+
+================================================================================
+## 4. Cloud Computing, Linux & DevOps Courses [VERIFIED + SAMPLE DATA]
+================================================================================
+### AWS (Amazon Web Services — Solutions Architect Associate)
+- Status: [VERIFIED COURSE]
+- Overview: EC2, VPC, S3, IAM, RDS, Load Balancing, Auto Scaling, serverless architecture, and cloud security best practices.
+- Duration [SAMPLE DATA]: 8 Weeks (2 months).
+- Fee (PKR) [SAMPLE DATA]: PKR 32,000.
+
+### Microsoft Azure (AZ-104 Administrator / AZ-900 Fundamentals)
+- Status: [VERIFIED COURSE]
+- Overview: Azure virtual networks, VMs, Entra ID (Azure AD), storage accounts, App Services, RBAC, monitoring, and hybrid cloud integration.
+- Duration [SAMPLE DATA]: 8 Weeks (2 months).
+- Fee (PKR) [SAMPLE DATA]: PKR 30,000.
+
+### RHCSA (Red Hat Certified System Administrator) & Linux Administration
+- Status: [VERIFIED COURSE]
+- Overview [VERIFIED]: Enterprise Linux administration covering shell scripting, permissions, LVM storage, systemd services, SELinux, firewalld, networking, and container basics.
+- Duration [SAMPLE DATA]: 8 Weeks (2 months).
+- Fee (PKR) [SAMPLE DATA]: PKR 26,000.
+
+### DevOps Engineering Bootcamp
+- Status: [VERIFIED COURSE]
+- Overview: Git, Docker, Kubernetes, CI/CD pipelines (GitHub Actions / Jenkins), Terraform Infrastructure-as-Code, and Linux/Cloud deployment automation.
+- Duration [SAMPLE DATA]: 12 Weeks (3 months).
+- Fee (PKR) [SAMPLE DATA]: PKR 45,000.
+
+================================================================================
+## 5. AI, Programming & Digital Skills Courses [VERIFIED + SAMPLE DATA]
+================================================================================
+### Python Programming & Agentic AI / Generative AI [VERIFIED + SAMPLE DATA]
+- Status: Python & Artificial Intelligence [VERIFIED]; Agentic AI curriculum details [SAMPLE DATA].
+- Overview [SAMPLE DATA]: Python fundamentals, APIs, RAG (Retrieval-Augmented Generation), LLM tool calling (Google Gemini & Groq APIs), multi-agent workflows, and practical AI app deployment.
+- Duration & Fee [SAMPLE DATA]: Python Core: 6 Weeks (PKR 20,000); Applied GenAI & Agentic AI: 10 Weeks (PKR 40,000).
+
+### Web Development, Mobile App Development & Digital Skills [VERIFIED + SAMPLE DATA]
+- Status: [VERIFIED COURSE AREAS]
+- Courses: Full-Stack Web Development, Mobile App Development, Graphic Designing, SEO & Digital Marketing, E-Commerce (Amazon VA / Daraz), Mobile Repairing, Medical Billing.
+- Typical Duration & Fee [SAMPLE DATA]: 8–12 Weeks, PKR 18,000 – PKR 35,000 depending on track.
+
+================================================================================
+## 6. Faculty & Instructors — Rawalpindi Campus [VERIFIED + SAMPLE DATA]
+================================================================================
+### Verified Instructor
+- Mr. Ahsan Ullah [VERIFIED]: Networking Trainer at Corvit Systems Rawalpindi (CCNA & CCNP Enterprise tracks).
+
+### Sample Additional Faculty Profiles [SAMPLE DATA]
+- Engr. Bilal Ahmed [SAMPLE DATA]: Senior Networking & CCIE Lead Trainer (CCIE Enterprise, HCIE Datacom, 12+ years ISP & enterprise routing experience). Teaches CCNP and CCIE Bootcamps.
+- Ms. Ayesha Siddiqui [SAMPLE DATA]: Cloud & Linux Principal Instructor (AWS Solutions Architect, Microsoft Azure Administrator, RHCSA). Teaches AWS, Azure, RHCSA, and DevOps.
+- Mr. Hamza Tariq [SAMPLE DATA]: Cybersecurity & Ethical Hacking Trainer (CEH, CompTIA Security+, Fortinet NSE4). Teaches CEH, SOC Analyst, and Firewall Administration.
+- Mr. Usman Farooq [SAMPLE DATA]: AI, Python & Agentic AI Instructor (M.S. Data Science, LLM & RAG systems practitioner). Teaches Python Core and Applied Generative / Agentic AI.
+
+================================================================================
+## 7. Weekly Class Timetable (Morning, Afternoon, Evening & Weekend) [SAMPLE DATA]
+================================================================================
+All timings below are [SAMPLE DATA] representing typical Rawalpindi campus batch slots.
+Confirm exact upcoming batch dates via WhatsApp (+92 311 1444473).
+
+### Morning Slot (9:30 AM – 11:30 AM) [SAMPLE DATA]
+- Mon / Wed / Fri: CCNA (200-301) — Lab 1; Python Core — Lab 3
+- Tue / Thu / Sat: RHCSA / Linux — Lab 2; Microsoft Azure — Lab 3
+
+### Afternoon Slot (2:00 PM – 4:00 PM) [SAMPLE DATA]
+- Mon / Wed / Fri: AWS Solutions Architect — Lab 2; Web Development — Lab 4
+- Tue / Thu / Sat: SOC Analyst — Lab 2; Graphic Designing & SEO — Lab 4
+
+### Evening Slot (6:00 PM – 8:30 PM, Working Professionals) [SAMPLE DATA]
+- Mon / Wed / Fri: CCNP Enterprise — Lab 1; Applied GenAI & Agentic AI — Lab 3
+- Tue / Thu / Sat: CEH (Certified Ethical Hacker) — Lab 2; DevOps Bootcamp — Lab 3
+
+### Weekend Slot (Saturday & Sunday, 10:00 AM – 2:00 PM) [SAMPLE DATA]
+- Sat & Sun: CCNA Fast-Track — Lab 1; CCIE Rack Bootcamp — Cisco Rack Room; CEH Weekend — Lab 2; AWS/Azure Combo — Lab 3.
+
+================================================================================
+## 8. Campus Labs & Training Facilities [SAMPLE DATA]
+================================================================================
+- Cisco & Huawei Physical Rack Lab [SAMPLE DATA]: Real Cisco ISR routers, Catalyst switches, and Huawei datacom racks with console/remote rack access for CCNA, CCNP, and CCIE students.
+- Cybersecurity & SOC Range [SAMPLE DATA]: Isolated virtualized attack/defense lab environment running Kali Linux, Metasploitable targets, SIEM dashboards, and virtual firewalls (Palo Alto / Fortinet).
+- Cloud, Linux & AI Compute Lab [SAMPLE DATA]: High-RAM workstations (32 GB RAM) supporting multi-VM RHCSA labs, Docker/Kubernetes clusters, and Python/LLM API development.
+- Backup Power & High-Speed Internet [SAMPLE DATA]: Dual-ISP fiber connectivity and UPS/generator backup so evening and weekend labs continue uninterrupted.
+- Exam Guidance Desk [SAMPLE DATA]: Pearson VUE / vendor exam voucher counseling and mock test preparation (exam vendor fees are separate from tuition).
+
+================================================================================
+## 9. Admission, Installment & Refund Policies [SAMPLE DATA]
+================================================================================
+### Admission Process [SAMPLE DATA]
+1. Visit 2nd Floor, Zawar Center (Main Murree Road, Rawalpindi) or message WhatsApp +92 311 1444473 for a free career counseling session and demo class.
+2. Submit registration form with CNIC / B-Form copy, 2 passport-size photos, and admission fee.
+3. Receive student ID, lab portal credentials, and batch schedule.
+
+### Fee Installments & Discounts [SAMPLE DATA]
+- Admission / Registration Fee [SAMPLE DATA]: PKR 2,000 (one-time, waived during seasonal drives).
+- Installment Plan [SAMPLE DATA]: 50% payable at admission; remaining 50% due before Week 4 of the course.
+- Discounts [SAMPLE DATA]: 10% early-bird or student ID discount; 15% group discount (3+ students enrolling together).
+
+### Attendance, Certification & Refund Policy [SAMPLE DATA]
+- Attendance Requirement [SAMPLE DATA]: Minimum 80% attendance and completion of practical lab assessments required to receive the Corvit Course Completion Certificate.
+- Free Repeat / Backup Policy [SAMPLE DATA]: Students who miss classes due to documented illness or university exams may attend backup sessions in another running batch within 6 months at no extra tuition cost.
+- Refund Policy [SAMPLE DATA]:
+  - 100% tuition refund (excluding one-time registration fee) if requested before the 2nd class of the batch.
+  - 50% tuition refund if requested within the first 7 calendar days (before 4th class).
+  - No cash refund after Week 1; however, fee credit can be transferred once to the next batch within 3 months.
+
+================================================================================
+## 10. Frequently Asked Questions (FAQs) [VERIFIED + SAMPLE DATA]
+================================================================================
+- Q: Where is Corvit Rawalpindi located?
+  A [VERIFIED]: 2nd Floor, Zawar Center, Near 6th Road Bridge (Opposite Rabi Center), Main Murree Road, Satellite Town, Rawalpindi.
+
+- Q: How can I contact Corvit Rawalpindi for batch timings or registration?
+  A [VERIFIED]: Call 051-4928004 or 051-4928005, WhatsApp +92 311 1444473, or email rwp@corvit.com.
+
+- Q: Are online classes available if I cannot attend on-campus in Rawalpindi?
+  A [VERIFIED]: Yes, Corvit Systems Rawalpindi offers both on-campus and live online training batches.
+
+- Q: Are official vendor certification exam fees (Cisco, EC-Council, AWS, Red Hat) included in the course fee?
+  A [SAMPLE DATA]: No. Tuition covers training, lab access, and the Corvit completion certificate. Official vendor exam vouchers are paid separately to the exam provider (e.g., Pearson VUE).
+
+- Q: Can I attend a free demo class before paying full fees?
+  A [SAMPLE DATA]: Yes, prospective students can book one free orientation/demo session via the front desk or WhatsApp (+92 311 1444473).
+
+- Q: Do you offer weekend or evening classes for university students and working professionals?
+  A [SAMPLE DATA]: Yes, evening slots (6:00 PM – 8:30 PM) and weekend slots (Saturday & Sunday, 10:00 AM – 2:00 PM) are available for major networking, cloud, cybersecurity, and AI tracks.
